@@ -1,39 +1,4 @@
 {
-  "https://www.technologyreview.com/2026/10/26/1147672/will-the-real-anthropic-please-stand-up/": {
-    "sent_at": "2026-10-26T19:00:07.427787",
-    "title": "Will the real Anthropic please stand up",
-    "url": "https://www.technologyreview.com/2026/10/26/1147672/will-the-real-anthropic-please-stand-up/"
-  },
-  "https://www.technologyreview.com/2026/10/27/1147693/the-download-anthropic-ipo-smarter-power-grids-exercise-pills/": {
-    "sent_at": "2026-10-27T18:31:35.166597",
-    "title": "The Download: Anthropic’s IPO, smarter power grids, and exercise pills",
-    "url": "https://www.technologyreview.com/2026/10/27/1147693/the-download-anthropic-ipo-smarter-power-grids-exercise-pills/"
-  },
-  "https://arstechnica.com/tech-policy/2026/10/no-human-at-the-helm-delaware-plan-would-let-ai-agents-run-entire-businesses/": {
-    "sent_at": "2026-10-27T22:53:18.615778",
-    "title": "\"No human at the helm\": Delaware plan would let AI agents run entire businesses",
-    "url": "https://arstechnica.com/tech-policy/2026/10/no-human-at-the-helm-delaware-plan-would-let-ai-agents-run-entire-businesses/"
-  },
-  "https://arstechnica.com/ai/2026/10/anthropic-ipo-warns-its-ai-could-blackmail-people-become-sentient-end-humanity/": {
-    "sent_at": "2026-10-27T22:53:18.615778",
-    "title": "Anthropic IPO warns its AI could blackmail people, become sentient, end humanity",
-    "url": "https://arstechnica.com/ai/2026/10/anthropic-ipo-warns-its-ai-could-blackmail-people-become-sentient-end-humanity/"
-  },
-  "https://www.technologyreview.com/2026/10/29/1147830/the-download-monitoring-ai-agents-climate-feedback-loops/": {
-    "sent_at": "2026-10-29T18:46:07.560123",
-    "title": "The Download: AI agent tracking and climate feedback loops",
-    "url": "https://www.technologyreview.com/2026/10/29/1147830/the-download-monitoring-ai-agents-climate-feedback-loops/"
-  },
-  "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/": {
-    "sent_at": "2026-10-30T22:51:10.569097",
-    "title": "Anthropic VS code extension on Cursor backdoored for nearly 12 hours",
-    "url": "https://arstechnica.com/security/2026/10/anthropic-vs-code-extension-on-cursor-backdoored-for-nearly-12-hours/"
-  },
-  "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/": {
-    "sent_at": "2026-10-30T22:51:10.569097",
-    "title": "Basically no one is using AI agents for their DoorDash orders",
-    "url": "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/"
-  },
   "https://www.technologyreview.com/2026/11/02/1147660/raising-the-quality-of-insights-in-agentic-analytics/": {
     "sent_at": "2026-11-02T22:06:03.554976",
     "title": "Raising the quality of insights in agentic analytics",
@@ -88,5 +53,10 @@
     "sent_at": "2026-11-24T22:53:18.121479",
     "title": "Raising the stakes for enterprise networks with AI modernization",
     "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+  },
+  "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/": {
+    "sent_at": "2026-12-01T03:30:01.390017",
+    "title": "Amazon takes another shot at productivity software, this time with AI agents",
+    "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
   }
 }
